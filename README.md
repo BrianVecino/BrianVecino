@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Hola soy brian , Desarrollador web de Argentina.
+
+Mi Stack tecnologico que manejo dia a dia.
+- 🌐 HTML5
+- 🎨 CSS3
+- ⚡ JavaScript
+- 🅰️ Angular
+
+- ¡Siempre abierto a nuevas tecnologias , oportunidades y colaboraciones!
